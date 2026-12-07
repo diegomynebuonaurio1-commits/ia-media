@@ -19,11 +19,11 @@ Un post su due della serie: "Cosa farei con l'IA se fossi un/una [mestiere]" con
 
 ## Idee (segna [x] quando pubblicata, numerazione del piano di lancio)
 - [x] 1 I 10 prompt che uso ogni giorno (post01)
-- [ ] 2 5 tool IA gratuiti che sembrano illegali
-- [ ] 3 Come usare questa pagina
-- [ ] 5 Il prompt che riassume un PDF di 50 pagine
-- [ ] 6 Smetti di scrivere "fammi un testo": scrivi così
-- [ ] 7 Curriculum riscritto dall'IA: prima e dopo
+- [ ] 2 (da verificare con Diego: piani gratuiti attuali dei tool, titolo meno "clickbait") 5 tool IA gratuiti che sembrano illegali
+- [ ] 3 Come usare questa pagina (in parte coperta da post00 Comincia da qui)
+- [x] 5 Il prompt che riassume un PDF di 50 pagine (post07, reel)
+- [x] 6 Smetti di scrivere "fammi un testo": scrivi così (post06)
+- [x] 7 Curriculum riscritto dall'IA: prima e dopo (post09, trial reel)
 - [ ] 10 La tua settimana pianificata in 2 minuti
 - [ ] 11 Come capire se un testo l'ha scritto l'IA
 - [x] 12 7 prompt per chi ha una partita IVA (post02)
@@ -49,3 +49,9 @@ Un post su due della serie: "Cosa farei con l'IA se fossi un/una [mestiere]" con
 | 2026-10-21 19:30 | post00 Comincia da qui (da fissare) | - |
 | 2026-10-23 18:00 | post04 reel | serie mestieri: elettricista |
 | 2026-10-25 18:00 | post05 trial reel | 4 trucchi ChatGPT |
+| 2026-12-08 10:00 | post06 carosello | 6 |
+| 2026-12-09 10:00 | post07 reel | 5 |
+| 2026-12-10 10:00 | post08 carosello | serie mestieri: ristoratore |
+| 2026-12-12 10:00 | post09 trial reel | 7 |
+
+Nota 07/12/2026: nessun post pubblicato tra il 26/10 e il 6/12. Dicembre: 4/20 post usati. Statistiche finora: reel colloquio 21 copertura, reel elettricista 8, caroselli 0; salvataggi e condivisioni ancora a zero.
