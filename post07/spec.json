@@ -1,0 +1,8 @@
+{"cover":{"sticker":"📄 PDF LUNGHI","huge":"50 pagine","line":"capite in *2 minuti*","sub":"4 prompt da usare con qualsiasi PDF.","chips":["Studio","Lavoro"]},
+"items":[
+{"emoji":"🧭","title":"Il riassunto *che serve a te*","prompt":"Riassumi questo documento in 7 punti. Per ognuno indica la pagina o la sezione da cui viene. Poi dimmi cosa riguarda me come [ruolo].","time":"Capito in 2 min","for":"Tutti"},
+{"emoji":"⚠️","title":"Scadenze, costi, *obblighi*","prompt":"Elenca in una tabella tutte le scadenze, gli importi e gli obblighi presenti nel documento, con la sezione in cui si trovano.","time":"Niente sorprese","for":"Contratti · Bandi"},
+{"emoji":"🔍","title":"Le risposte *con le prove*","prompt":"Rispondi solo usando il documento: [domanda]. Cita la frase esatta. Se la risposta non c'è, scrivi che non c'è.","time":"Zero invenzioni","for":"Verifica"},
+{"emoji":"🧠","title":"Verifica *se hai capito*","prompt":"Fammi 5 domande sul documento, una alla volta. Dopo ogni mia risposta dimmi se è giusta e cosa mi è sfuggito.","time":"Lo ricordi davvero","for":"Studio"}
+],
+"end":{"title":"Ne vuoi *altri 20?*","kw":"PROMPT","sub":"Scrivilo nei commenti 👆 e te li mando in privato.<br>Segui per un prompt nuovo ogni giorno."}}

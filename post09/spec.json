@@ -1,0 +1,8 @@
+{"cover":{"sticker":"📄 CURRICULUM","huge":"Il tuo CV","line":"riscritto *dall'IA*","sub":"4 prompt, prima e dopo. Salvalo.","chips":["Lavoro","Carriera"]},
+"items":[
+{"emoji":"🔎","title":"Trova i *punti deboli*","prompt":"Leggi il mio curriculum come un selezionatore per [ruolo]: [incolla]. Dimmi le 5 cose che mi farebbero scartare e come correggerle.","time":"Occhio esterno","for":"CV"},
+{"emoji":"📈","title":"Da compiti a *risultati*","prompt":"Riscrivi queste esperienze trasformando i compiti in risultati concreti, con numeri dove li ho dati io. Non inventare dati: [incolla].","time":"CV più forte","for":"Esperienze"},
+{"emoji":"🎯","title":"Adattalo *all'annuncio*","prompt":"Ecco l'annuncio: [incolla]. Ecco il mio CV: [incolla]. Dimmi quali parole chiave mancano e riscrivi il profilo iniziale in 4 righe su misura.","time":"Passi i filtri","for":"Candidatura"},
+{"emoji":"✉️","title":"La *lettera* in 2 minuti","prompt":"Scrivi una lettera di presentazione di massimo 150 parole per [ruolo] in [azienda], usando solo le informazioni del mio CV. Tono sicuro, non arrogante.","time":"Candidatura pronta","for":"Lettera"}
+],
+"end":{"title":"Ne vuoi *altri 20?*","kw":"PROMPT","sub":"Scrivilo nei commenti 👆 e te li mando in privato.<br>Segui per un prompt nuovo ogni giorno."}}

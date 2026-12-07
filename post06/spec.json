@@ -1,0 +1,12 @@
+{"cover":{"sticker":"✂️ COPIA E INCOLLA","huge":"Basta","line":"scrivere *\"fammi un testo\"*","sub":"8 prompt che danno all'IA quello che le serve.<br>Il #3 da solo vale il salvataggio.","chips":["ChatGPT","Claude","Gemini"]},
+"items":[
+{"emoji":"🎯","title":"Di' *a chi* scrivi e *perché*","prompt":"Scrivi un testo per [destinatario] con questo obiettivo: [cosa deve fare chi legge]. Contesto: [2-3 righe sulla situazione].","time":"Testo mirato","for":"Tutti"},
+{"emoji":"📏","title":"Fissa *lunghezza e tono*","prompt":"Massimo [numero] parole, tono [cordiale / formale / diretto], frasi brevi, niente parole inglesi inutili. Argomento: [argomento].","time":"Zero tagli dopo","for":"Lavoro · Social"},
+{"emoji":"❓","title":"Fatti fare *le domande prima*","prompt":"Devo scrivere [tipo di testo] su [argomento]. Prima di scrivere fammi 5 domande per capire cosa mi serve davvero. Scrivi solo dopo le mie risposte.","time":"Niente riscritture","for":"Tutti"},
+{"emoji":"📎","title":"Dagli *un esempio* da imitare","prompt":"Ecco un testo che mi piace: [incolla]. Scrivine uno nuovo su [argomento] con lo stesso stile, la stessa lunghezza e la stessa struttura, senza copiarne le frasi.","time":"Il tuo stile","for":"Social · Mail"},
+{"emoji":"🧱","title":"Decidi tu *la struttura*","prompt":"Scrivi [tipo di testo] su [argomento] con questa struttura: una frase d'apertura, 3 punti con un esempio ciascuno, una chiusura con l'azione da fare.","time":"Ordine subito","for":"Lavoro"},
+{"emoji":"🚫","title":"Di' cosa *non* vuoi","prompt":"Scrivi [tipo di testo] su [argomento]. Evita: frasi fatte, punti esclamativi, aggettivi come \"incredibile\" o \"rivoluzionario\", introduzioni lunghe.","time":"Niente aria fritta","for":"Tutti"},
+{"emoji":"🔀","title":"Chiedi *3 versioni* diverse","prompt":"Dammi 3 versioni di [testo]: una breve, una più calda, una più professionale. Per ognuna dimmi in una riga quando usarla.","time":"Scegli la migliore","for":"Mail · Post"},
+{"emoji":"🔁","title":"Fallo *rileggere a lei*","prompt":"Rileggi il testo che hai scritto come se fossi [destinatario]: cosa non è chiaro, cosa è di troppo, cosa manca? Poi riscrivilo migliorato.","time":"Meno errori","for":"Tutti"}
+],
+"end":{"title":"Ne vuoi *altri 20?*","kw":"PROMPT","sub":"Scrivilo nei commenti 👆 e te li mando in privato.<br>Segui per un prompt nuovo ogni giorno."}}

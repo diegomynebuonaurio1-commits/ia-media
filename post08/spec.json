@@ -1,0 +1,12 @@
+{"cover":{"sticker":"🧰 IA PER MESTIERE","huge":"Ristoratore","line":"dal *menu* ai *post della settimana*","sub":"8 prompt per la sala, la cucina e i social.<br>I prezzi e le scelte restano tuoi.","chips":["Ristoranti","Bar","Partita IVA"]},
+"items":[
+{"emoji":"📋","title":"Il menu *descritto bene*","prompt":"Ecco i piatti del mio menu con gli ingredienti: [elenco]. Scrivi per ognuno una descrizione di massimo 15 parole, invitante ma senza esagerare. Non inventare ingredienti.","time":"Risparmi ~1 ora","for":"Menu"},
+{"emoji":"🌍","title":"Il menu *in inglese*","prompt":"Traduci questo menu in inglese per turisti: [incolla]. Lascia in italiano i nomi dei piatti tipici e aggiungi tra parentesi una spiegazione breve.","time":"Turisti contenti","for":"Menu"},
+{"emoji":"⭐","title":"Rispondi alle *recensioni*","prompt":"Rispondi a questa recensione del mio ristorante: [incolla]. Tono gentile e sincero, massimo 60 parole. Ringrazia, riconosci il problema se c'è, niente scuse generiche.","time":"5 min a recensione","for":"Google · TripAdvisor"},
+{"emoji":"📸","title":"I post *della settimana*","prompt":"Ho un [tipo di locale] a [città]. Questa settimana propongo: [piatti/eventi]. Scrivi 4 didascalie Instagram brevi, una per giorno, ognuna con un invito a prenotare.","time":"Social fatti","for":"Instagram"},
+{"emoji":"🛒","title":"La lista della *spesa*","prompt":"Per questi piatti e queste porzioni previste: [elenco]. Prepara la lista della spesa divisa per fornitore (carne, pesce, verdura, secco) con quantità indicative.","time":"Risparmi ~20 min","for":"Cucina"},
+{"emoji":"♻️","title":"Il piatto *anti-spreco*","prompt":"In frigo mi avanzano: [ingredienti]. Proponi 3 piatti del giorno da mettere in lavagna, adatti a un [tipo di locale], con tempi di preparazione.","time":"Meno sprechi","for":"Cucina"},
+{"emoji":"💬","title":"Il messaggio *per le prenotazioni*","prompt":"Scrivi un messaggio WhatsApp breve per confermare le prenotazioni: nome, giorno, ora, numero di persone, e la richiesta di avvisare in caso di disdetta.","time":"30 secondi","for":"Sala"},
+{"emoji":"👥","title":"I *turni* dello staff","prompt":"Ho [numero] persone in sala e [numero] in cucina, aperto [giorni e orari]. Proponi una tabella dei turni settimanali equa, con un giorno libero a testa.","time":"Meno discussioni","for":"Staff"}
+],
+"end":{"title":"Fai un *altro mestiere?*","kw":"PROMPT","sub":"Commenta il tuo lavoro 👆 e faccio il prossimo post per te.<br>Oppure scrivi PROMPT e ti mando la guida."}}
