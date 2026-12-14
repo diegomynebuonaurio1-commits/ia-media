@@ -10,12 +10,12 @@ Pagina Instagram italiana "senza volto" sull'IA usata davvero: prompt pronti e s
 
 ## Calendario
 - PIANO GRATUITO METRICOOL: massimo 20 post programmati al mese (controlla con getScheduledPosts quanti ce ne sono già nel mese prima di programmarne altri).
-- 4 post a settimana: 2 caroselli (mar, gio) e 2 reel (mer, sab). Reel: `python3 tools/make_reel.py postNN/spec.json postNN/reel.mp4 4` (spec con 4 prompt brevi, 1080x1920, ~25 s, con musica originale generata da tools/music.py, senza copyright), su Metricool type REEL con videoCoverMilliseconds 500. Un reel su due può essere TRIAL_REEL per raggiungere chi non segue.
+- 4 post a settimana: 2 caroselli (mar, gio) e 2 reel (mer, sab). Reel: `python3 tools/make_reel.py postNN/spec.json postNN/reel.mp4 4` (spec con 4 prompt brevi, 1080x1920, ~25 s, con musica originale generata da tools/music.py, senza copyright), su Metricool type REEL con videoCoverMilliseconds 500. Un reel su due può essere TRIAL_REEL per raggiungere chi non segue. ATTENZIONE: il 12/12 il trial reel post09 è stato rifiutato da Instagram (account sotto la soglia di follower richiesta): usare solo REEL finché l'account non cresce.
 - Vecchia regola sostituita: 4 caroselli a settimana (mar, mer, gio, sab) all'orario migliore indicato da Metricool (getBestTimeToPostByNetwork), brand Metricool 7555398, fuso Europe/Rome.
 - Immagini: caricate in questo repo, URL https://raw.githubusercontent.com/diegomynebuonaurio1-commits/ia-media/main/postNN/slide_XX.jpg
 
 ## Serie fissa "L'IA per il tuo mestiere" (ispirata ai profili che crescono di più)
-Un post su due della serie: "Cosa farei con l'IA se fossi un/una [mestiere]" con sottotitolo "dal [input] al [risultato]" (es. dal vocale al preventivo). Mestieri: commercialista, elettricista, idraulico, parrucchiere, centro estetico, ristoratore, agente immobiliare, fotografo, personal trainer, avvocato, insegnante, fonico/service audio. Solo flussi realistici con strumenti esistenti e prompt concreti; niente promesse di guadagno.
+Un post su due della serie: "Cosa farei con l'IA se fossi un/una [mestiere]" con sottotitolo "dal [input] al [risultato]" (es. dal vocale al preventivo). Mestieri fatti: elettricista (post04), ristoratore (post08), parrucchiere (post13). Mestieri: commercialista, elettricista, idraulico, parrucchiere, centro estetico, ristoratore, agente immobiliare, fotografo, personal trainer, avvocato, insegnante, fonico/service audio. Solo flussi realistici con strumenti esistenti e prompt concreti; niente promesse di guadagno.
 
 ## Idee (segna [x] quando pubblicata, numerazione del piano di lancio)
 - [x] 1 I 10 prompt che uso ogni giorno (post01)
@@ -24,11 +24,11 @@ Un post su due della serie: "Cosa farei con l'IA se fossi un/una [mestiere]" con
 - [x] 5 Il prompt che riassume un PDF di 50 pagine (post07, reel)
 - [x] 6 Smetti di scrivere "fammi un testo": scrivi così (post06)
 - [x] 7 Curriculum riscritto dall'IA: prima e dopo (post09, trial reel)
-- [ ] 10 La tua settimana pianificata in 2 minuti
+- [x] 10 La tua settimana pianificata in 2 minuti (post10)
 - [ ] 11 Come capire se un testo l'ha scritto l'IA
 - [x] 12 7 prompt per chi ha una partita IVA (post02)
-- [ ] 13 Rispondi alle recensioni negative senza perdere la calma
-- [ ] 15 Studia il doppio più veloce con questo metodo
+- [x] 13 Rispondi alle recensioni negative senza perdere la calma (post12)
+- [x] 15 Studia il doppio più veloce con questo metodo (post11, reel)
 - [ ] 16 ChatGPT, Claude o Gemini: quale usare per cosa
 - [ ] 18 Trova un nome per il tuo progetto in 1 minuto
 - [x] 20 Prompt per preparare un colloquio (post03, reel)
@@ -52,6 +52,12 @@ Un post su due della serie: "Cosa farei con l'IA se fossi un/una [mestiere]" con
 | 2026-12-08 10:00 | post06 carosello | 6 |
 | 2026-12-09 10:00 | post07 reel | 5 |
 | 2026-12-10 10:00 | post08 carosello | serie mestieri: ristoratore |
-| 2026-12-12 10:00 | post09 trial reel | 7 |
+| 2026-12-12 10:00 | post09 trial reel (ERRORE: non pubblicato, soglia follower trial reel) | 7 |
+| 2026-12-15 10:00 | post10 carosello | 10 |
+| 2026-12-16 10:00 | post11 reel | 15 |
+| 2026-12-17 10:00 | post12 carosello | 13 |
+| 2026-12-19 10:00 | post13 reel | serie mestieri: parrucchiere |
 
 Nota 07/12/2026: nessun post pubblicato tra il 26/10 e il 6/12. Dicembre: 4/20 post usati. Statistiche finora: reel colloquio 21 copertura, reel elettricista 8, caroselli 0; salvataggi e condivisioni ancora a zero.
+
+Nota 14/12/2026: settimana 7-13/12 → follower 0 (nessun nuovo), reel PDF 14 copertura e 0 salvataggi, caroselli 0 copertura. Dicembre: 8/20 post usati (incluso post09 in errore). I reel rendono più dei caroselli: dare priorità ai reel.
