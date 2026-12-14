@@ -1,0 +1,8 @@
+{"cover":{"sticker":"📚 STUDIO","huge":"4 prompt","line":"per studiare *il doppio più veloce*","sub":"Salvalo prima del prossimo esame.","chips":["Scuola","Università"]},
+"items":[
+{"emoji":"🗺️","title":"La *mappa* del capitolo","prompt":"Ecco il capitolo da studiare: [incolla]. Fammi uno schema con i 5 concetti principali, come sono collegati tra loro e una frase per ognuno.","time":"Capisci in 5 min","for":"Prima lettura"},
+{"emoji":"❓","title":"L'*interrogazione* finta","prompt":"Interrogami su [argomento] come un professore. Una domanda alla volta, aspetta la mia risposta, correggimi e poi fai la successiva. Alla fine dimmi cosa ripassare.","time":"Ripasso attivo","for":"Esami"},
+{"emoji":"🧒","title":"Spiegalo *semplice*","prompt":"Non capisco [concetto]. Spiegamelo con un esempio di vita quotidiana, poi chiedimi di rispiegartelo con parole mie e dimmi se ho capito davvero.","time":"Niente blocchi","for":"Concetti difficili"},
+{"emoji":"📆","title":"Il *piano* fino all'esame","prompt":"Ho l'esame di [materia] il [data], devo studiare [capitoli] e ho [ore] al giorno. Fammi un piano giorno per giorno con ripassi e 2 giorni di margine.","time":"Arrivi pronto","for":"Organizzazione"}
+],
+"end":{"title":"Ne vuoi *altri 20?*","kw":"PROMPT","sub":"Scrivilo nei commenti 👆 e te li mando in privato.<br>Segui per un prompt nuovo ogni settimana."}}

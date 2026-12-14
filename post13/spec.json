@@ -1,0 +1,8 @@
+{"cover":{"sticker":"🧰 IA PER MESTIERE","huge":"Parrucchiere","line":"dal *messaggio* all'*agenda piena*","sub":"4 prompt per il salone. Le forbici restano tue.","chips":["Saloni","Partita IVA"]},
+"items":[
+{"emoji":"💬","title":"Rispondi ai *messaggi* in un attimo","prompt":"Scrivi 5 risposte WhatsApp brevi e cordiali per il mio salone: conferma appuntamento, spostamento, disdetta, richiesta prezzi e promemoria il giorno prima.","time":"Risparmi ~20 min","for":"Clienti"},
+{"emoji":"🗓️","title":"I *buchi in agenda*","prompt":"Martedì e mercoledì ho dei buchi in agenda. Scrivi un messaggio per i clienti abituali che proponga questi orari liberi: [orari], senza sembrare disperato.","time":"Agenda più piena","for":"Prenotazioni"},
+{"emoji":"📸","title":"Il post *prima e dopo*","prompt":"Ho fatto questo lavoro: [descrizione: taglio, colore, tecnica]. Scrivi una didascalia Instagram breve che spieghi il risultato e inviti a prenotare. Niente esagerazioni.","time":"Social fatti","for":"Instagram"},
+{"emoji":"🧴","title":"I *consigli* da dare a casa","prompt":"Scrivi un messaggio da mandare dopo [trattamento] con 4 consigli semplici per mantenere il risultato a casa, in tono amichevole.","time":"Clienti fidelizzati","for":"Dopo servizio"}
+],
+"end":{"title":"Fai un *mestiere?*","kw":"PROMPT","sub":"Commenta il tuo lavoro e faccio il prossimo video per te 👇"}}
