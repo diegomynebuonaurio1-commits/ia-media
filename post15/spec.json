@@ -1,0 +1,8 @@
+{"cover":{"sticker":"🛒 PRIMA DI COMPRARE","huge":"4 prompt","line":"prima di *ogni acquisto*","sub":"Salvalo prima dei saldi.","chips":["Shopping","Risparmio"]},
+"items":[
+{"emoji":"🔍","title":"Cosa *ti serve davvero*","prompt":"Voglio comprare [prodotto] e posso spendere [cifra]. Prima fammi 5 domande su come lo userò. Poi dimmi quali caratteristiche contano davvero e quali sono solo marketing.","time":"Niente fuffa","for":"Prima di cercare"},
+{"emoji":"⚖️","title":"Il *confronto* onesto","prompt":"Confronta [modello A] e [modello B] in una tabella, solo con le differenze che contano per [uso]. Se non sei sicuro di un dato, scrivilo e dimmi dove verificarlo.","time":"Scegli in 5 min","for":"Confronto"},
+{"emoji":"⭐","title":"Le *recensioni* in 30 secondi","prompt":"Ecco alcune recensioni del prodotto: [incolla]. Dimmi i 3 difetti che tornano più spesso e se mi riguardano, visto che lo userò per [uso].","time":"Risparmi ~20 min","for":"Prima di pagare"},
+{"emoji":"🤔","title":"L'*anti-impulso*","prompt":"Sto per comprare [prodotto] a [prezzo]. Fai l'avvocato del diavolo: 5 domande per capire se mi serve davvero o se posso aspettare, usare quello che ho o prenderlo usato.","time":"Meno pentimenti","for":"Acquisti d'impulso"}
+],
+"end":{"title":"Ne vuoi *altri 20?*","kw":"PROMPT","sub":"Scrivilo nei commenti 👆 e te li mando in privato.<br>Segui per un prompt nuovo ogni settimana."}}

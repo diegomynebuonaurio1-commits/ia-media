@@ -1,0 +1,8 @@
+{"cover":{"sticker":"💡 NOMI","huge":"4 prompt","line":"per trovare *il nome giusto*","sub":"Per il tuo progetto, in 1 minuto.","chips":["Progetti","Attività"]},
+"items":[
+{"emoji":"💡","title":"20 nomi *in 4 stili*","prompt":"Sto lanciando [progetto] per [pubblico]. Dammi 20 nomi divisi in 4 stili: descrittivo, inventato, evocativo, gioco di parole. Massimo 2 parole, facili da pronunciare in italiano.","time":"1 minuto","for":"Brainstorming"},
+{"emoji":"✂️","title":"La *scrematura*","prompt":"Tra questi nomi: [elenco], scegli i 5 migliori per memorabilità, pronuncia e originalità. Dai un voto da 1 a 10 a ciascuno e spiegami il punto debole di ognuno.","time":"Scegli meglio","for":"Selezione"},
+{"emoji":"🗣️","title":"Il *test del cliente*","prompt":"Immagina di essere [cliente tipo]. Senti il nome [nome] per la prima volta: cosa pensi che venda? Ti ispira fiducia? Cosa ricorderesti il giorno dopo?","time":"Feedback subito","for":"Verifica"},
+{"emoji":"✅","title":"Prima di *sceglierlo*","prompt":"Per il nome [nome] fammi una checklist delle verifiche da fare prima di usarlo: dominio, profili social, marchi registrati, significato in altre lingue. Dimmi dove controllare ognuna.","time":"Niente sorprese","for":"Ultimo passo"}
+],
+"end":{"title":"Ne vuoi *altri 20?*","kw":"PROMPT","sub":"Scrivilo nei commenti 👆 e te li mando in privato.<br>Segui per un prompt nuovo ogni settimana."}}
