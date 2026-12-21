@@ -30,11 +30,11 @@ Un post su due della serie: "Cosa farei con l'IA se fossi un/una [mestiere]" con
 - [x] 13 Rispondi alle recensioni negative senza perdere la calma (post12)
 - [x] 15 Studia il doppio più veloce con questo metodo (post11, reel)
 - [ ] 16 ChatGPT, Claude o Gemini: quale usare per cosa
-- [ ] 18 Trova un nome per il tuo progetto in 1 minuto
+- [x] 18 Trova un nome per il tuo progetto in 1 minuto (post17, reel)
 - [x] 20 Prompt per preparare un colloquio (post03, reel)
-- [ ] 21 L'IA ha fatto i conti di casa: ecco come
-- [ ] 22 Quello che l'IA NON deve sapere di te
-- [ ] 26 10 domande da fare all'IA prima di un acquisto
+- [x] 21 L'IA ha fatto i conti di casa: ecco come (post14)
+- [x] 22 Quello che l'IA NON deve sapere di te (post16)
+- [x] 26 10 domande da fare all'IA prima di un acquisto (post15, reel)
 - [ ] 27 Scrivi post per la tua attività per un mese
 - [ ] 28 Gli strumenti IA del mese: cosa vale la pena provare
 - [ ] 30 Il prompt più utile che conosco
@@ -57,7 +57,13 @@ Un post su due della serie: "Cosa farei con l'IA se fossi un/una [mestiere]" con
 | 2026-12-16 10:00 | post11 reel | 15 |
 | 2026-12-17 10:00 | post12 carosello | 13 |
 | 2026-12-19 10:00 | post13 reel | serie mestieri: parrucchiere |
+| 2026-12-22 10:00 | post14 carosello | 21 |
+| 2026-12-23 10:00 | post15 reel | 26 |
+| 2026-12-24 10:00 | post16 carosello | 22 |
+| 2026-12-26 10:00 | post17 reel | 18 |
 
 Nota 07/12/2026: nessun post pubblicato tra il 26/10 e il 6/12. Dicembre: 4/20 post usati. Statistiche finora: reel colloquio 21 copertura, reel elettricista 8, caroselli 0; salvataggi e condivisioni ancora a zero.
 
 Nota 14/12/2026: settimana 7-13/12 → follower 0 (nessun nuovo), reel PDF 14 copertura e 0 salvataggi, caroselli 0 copertura. Dicembre: 8/20 post usati (incluso post09 in errore). I reel rendono più dei caroselli: dare priorità ai reel.
+
+Nota 21/12/2026: settimana 14-20/12 → 0 follower nuovi; reel studio (post11) 76 copertura e 82 visualizzazioni ma tempo medio di visione 2,3 s; reel parrucchiere 1 copertura; caroselli 0 copertura; salvataggi e condivisioni ancora a zero. Questa settimana nessun post della serie mestieri (finora rende meno) e solo REEL, niente trial reel. Dicembre: 12/20 post usati (incluso post09 in errore).
