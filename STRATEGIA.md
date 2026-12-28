@@ -25,7 +25,7 @@ Un post su due della serie: "Cosa farei con l'IA se fossi un/una [mestiere]" con
 - [x] 6 Smetti di scrivere "fammi un testo": scrivi così (post06)
 - [x] 7 Curriculum riscritto dall'IA: prima e dopo (post09, trial reel)
 - [x] 10 La tua settimana pianificata in 2 minuti (post10)
-- [ ] 11 Come capire se un testo l'ha scritto l'IA
+- [x] 11 Come capire se un testo l'ha scritto l'IA (post18)
 - [x] 12 7 prompt per chi ha una partita IVA (post02)
 - [x] 13 Rispondi alle recensioni negative senza perdere la calma (post12)
 - [x] 15 Studia il doppio più veloce con questo metodo (post11, reel)
@@ -35,9 +35,10 @@ Un post su due della serie: "Cosa farei con l'IA se fossi un/una [mestiere]" con
 - [x] 21 L'IA ha fatto i conti di casa: ecco come (post14)
 - [x] 22 Quello che l'IA NON deve sapere di te (post16)
 - [x] 26 10 domande da fare all'IA prima di un acquisto (post15, reel)
-- [ ] 27 Scrivi post per la tua attività per un mese
+- [x] 27 Scrivi post per la tua attività per un mese (post20)
 - [ ] 28 Gli strumenti IA del mese: cosa vale la pena provare
-- [ ] 30 Il prompt più utile che conosco
+- [x] 30 Il prompt più utile che conosco (post19, reel: 4 prompt più utili)
+- [x] 31 (nuova) Propositi 2027 che durano: 4 prompt (post21, reel)
 (I reel 4, 8, 9, 14, 17, 19, 23, 24, 25, 29 richiedono registrazioni di Diego: preparare solo i copioni.)
 
 ## Registro pubblicazioni
@@ -61,9 +62,15 @@ Un post su due della serie: "Cosa farei con l'IA se fossi un/una [mestiere]" con
 | 2026-12-23 10:00 | post15 reel | 26 |
 | 2026-12-24 10:00 | post16 carosello | 22 |
 | 2026-12-26 10:00 | post17 reel | 18 |
+| 2026-12-29 10:00 | post18 carosello | 11 |
+| 2026-12-30 10:00 | post19 reel | 30 |
+| 2026-12-31 10:00 | post20 carosello | 27 |
+| 2027-01-02 10:00 | post21 reel | 31 (propositi 2027) |
 
 Nota 07/12/2026: nessun post pubblicato tra il 26/10 e il 6/12. Dicembre: 4/20 post usati. Statistiche finora: reel colloquio 21 copertura, reel elettricista 8, caroselli 0; salvataggi e condivisioni ancora a zero.
 
 Nota 14/12/2026: settimana 7-13/12 → follower 0 (nessun nuovo), reel PDF 14 copertura e 0 salvataggi, caroselli 0 copertura. Dicembre: 8/20 post usati (incluso post09 in errore). I reel rendono più dei caroselli: dare priorità ai reel.
 
 Nota 21/12/2026: settimana 14-20/12 → 0 follower nuovi; reel studio (post11) 76 copertura e 82 visualizzazioni ma tempo medio di visione 2,3 s; reel parrucchiere 1 copertura; caroselli 0 copertura; salvataggi e condivisioni ancora a zero. Questa settimana nessun post della serie mestieri (finora rende meno) e solo REEL, niente trial reel. Dicembre: 12/20 post usati (incluso post09 in errore).
+
+Nota 28/12/2026: settimana 21-27/12 → 0 follower nuovi; copertura totale 4 (solo reel nomi post17: 4 copertura, tempo medio di visione 0,9 s, skip rate 100%); reel acquisti post15 0, caroselli post14 e post16 0 copertura; salvataggi e condivisioni ancora a zero. Programmati post18-21 tutti come REEL/POST normali (niente trial reel: soglia follower). Dicembre: 15/20 post usati (incluso post09 in errore); gennaio: 1/20.

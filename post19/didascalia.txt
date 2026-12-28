@@ -5,7 +5,7 @@ Se dovessi tenere solo 4 prompt, terrei questi. 🏆
 3. Dammela in tabella: cosa, quando, quanto tempo
 4. Cosa non ti ho chiesto
 
-Funzionano con qualsiasi richiesta: aggiungili in coda alla tua domanda in ChatGPT, Claude o Gemini e sostituisci le parti tra [parentesi]. Il #2 da solo migliora metà delle risposte.
+Funzionano con qualsiasi richiesta in ChatGPT, Claude o Gemini: il #1 per iniziare la conversazione, il #2 e il #3 dopo una risposta, il #4 prima di decidere. Sostituisci le parti tra [parentesi]. Il #2 è quello che uso più spesso.
 
 Metti in pausa per copiare i prompt, oppure commenta PROMPT e te li mando in privato con altri 20.
 
