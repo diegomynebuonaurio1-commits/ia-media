@@ -1,0 +1,12 @@
+{"cover":{"sticker":"📅 GENNAIO","huge":"8 prompt","line":"per un mese di post *in un'ora*","sub":"Il calendario della tua attività<br>pronto prima che inizi l'anno.","chips":["Attività","Social","Partita IVA"]},
+"items":[
+{"emoji":"🧭","title":"Le domande *dei tuoi clienti*","prompt":"Ho un'attività di [tipo] a [città]. I miei clienti sono [descrizione]. Elenca le 10 domande o problemi più frequenti che hanno e che potrei trasformare in post.","time":"5 minuti","for":"Idee"},
+{"emoji":"🗓️","title":"Il calendario *del mese*","prompt":"Con queste idee: [elenco], creami un calendario di gennaio con 3 post a settimana, alternando consigli, dietro le quinte e offerte. Per ogni post: giorno, tema e formato (foto, carosello, video).","time":"Risparmi ~1 ora","for":"Organizzazione"},
+{"emoji":"✍️","title":"Le didascalie *già scritte*","prompt":"Scrivi la didascalia per un post su [tema]. Tono [amichevole/professionale], massimo 80 parole, una domanda finale per far commentare e 5 hashtag legati a [città] e al mio settore.","time":"2 min a post","for":"Scrittura"},
+{"emoji":"📸","title":"Cosa *fotografare*","prompt":"Per questi post: [elenco], dimmi cosa fotografare o filmare con lo smartphone, con che luce e da che angolazione, senza attrezzatura particolare.","time":"Foto migliori","for":"Contenuti"},
+{"emoji":"🎬","title":"5 video *da girare da solo*","prompt":"Dammi 5 idee di video da 15 secondi per un'attività di [tipo] che posso girare da solo con il telefono, con il testo da scrivere a schermo per ciascuno.","time":"Idee pronte","for":"Reel"},
+{"emoji":"🔁","title":"Un post, *quattro usi*","prompt":"Da questo post: [testo], ricava una storia Instagram, un messaggio WhatsApp per i clienti e un aggiornamento per la scheda Google della mia attività, adattando lunghezza e tono.","time":"Risparmi ~20 min","for":"Riutilizzo"},
+{"emoji":"💬","title":"Le risposte *ai messaggi*","prompt":"Ecco le domande che ricevo più spesso nei commenti e in privato: [elenco]. Preparami risposte brevi e cordiali, pronte da copiare, con le informazioni che ti do: [orari, prezzi, contatti].","time":"Rispondi in 10 s","for":"Clienti"},
+{"emoji":"📊","title":"Il controllo *di fine mese*","prompt":"Ecco i risultati dei miei post di gennaio (copertura, salvataggi, messaggi ricevuti): [dati]. Dimmi quali temi hanno funzionato meglio e cosa ripetere a febbraio.","time":"Impari dai dati","for":"Analisi"}
+],
+"end":{"title":"Ne vuoi *altri 20?*","kw":"PROMPT","sub":"Scrivilo nei commenti 👆 e te li mando in privato.<br>Segui per un prompt nuovo ogni settimana."}}

@@ -1,0 +1,8 @@
+{"cover":{"sticker":"🏆 I MIGLIORI","huge":"4 prompt","line":"che *uso più di tutti*","sub":"Funzionano con qualsiasi domanda.","chips":["ChatGPT","Claude","Gemini"]},
+"items":[
+{"emoji":"❓","title":"Prima *le domande*","prompt":"Voglio [obiettivo]. Prima di rispondere fammi 5 domande per capire la mia situazione, una alla volta. Poi dammi una soluzione su misura.","time":"Risposte su misura","for":"Tutto"},
+{"emoji":"🔁","title":"Critica *la tua risposta*","prompt":"Rileggi la risposta che mi hai appena dato. Trova i 3 punti più deboli o dove potresti sbagliare, poi riscrivila migliorata.","time":"Meno errori","for":"Tutto"},
+{"emoji":"📋","title":"Dammela *in tabella*","prompt":"Rifai la risposta in una tabella con tre colonne: cosa fare, entro quando, quanto tempo serve. Massimo 7 righe.","time":"Subito pratica","for":"Lavoro · Casa"},
+{"emoji":"🧭","title":"Cosa *non ti ho chiesto*","prompt":"Su [tema], cosa dovrei sapere che non ti ho chiesto? Dammi i 3 errori più comuni di chi è nella mia situazione e come evitarli.","time":"Zero sorprese","for":"Decisioni"}
+],
+"end":{"title":"Ne vuoi *altri 20?*","kw":"PROMPT","sub":"Scrivilo nei commenti 👆 e te li mando in privato.<br>Segui per un prompt nuovo ogni settimana."}}

@@ -1,0 +1,8 @@
+{"cover":{"sticker":"🎯 2027","huge":"4 prompt","line":"per propositi *che durano*","sub":"Anche dopo la seconda settimana di gennaio.","chips":["Obiettivi","Abitudini"]},
+"items":[
+{"emoji":"🎯","title":"Dal desiderio *all'obiettivo*","prompt":"Il mio buon proposito è [proposito]. Trasformalo in un obiettivo concreto e misurabile per i prossimi 3 mesi, con il primo passo da fare questa settimana.","time":"2 minuti","for":"Inizio"},
+{"emoji":"🪜","title":"Il piano *minimo*","prompt":"Per [obiettivo] ho [minuti] al giorno. Creami un piano settimana per settimana per gennaio, partendo facile, e dimmi la versione minima da fare anche nei giorni no.","time":"Niente scuse","for":"Piano"},
+{"emoji":"🧱","title":"Gli ostacoli, *in anticipo*","prompt":"Di solito mollo i propositi per questi motivi: [motivi]. Per ognuno proponimi una soluzione pratica da preparare adesso, prima che succeda.","time":"Molli meno","for":"Costanza"},
+{"emoji":"✅","title":"Il check *della domenica*","prompt":"Questa settimana per [obiettivo] ho fatto: [resoconto]. Dimmi cosa è andato bene, cosa cambiare e qual è il passo per la settimana prossima.","time":"5 min a settimana","for":"Controllo"}
+],
+"end":{"title":"Ne vuoi *altri 20?*","kw":"PROMPT","sub":"Scrivilo nei commenti 👆 e te li mando in privato.<br>Segui per un prompt nuovo ogni settimana."}}
