@@ -1,5 +1,39 @@
 # @ia.senzafuffa – istruzioni operative
 
+## DAL 30/12/2026: SOLO REEL 3D SUL MONDO DELLO SPETTACOLO DAL VIVO (decisione di Diego)
+Questa sezione vale piu' di tutto quello che segue. Niente piu' caroselli, post statici o reel di soli testi.
+- Formato unico: reel 3D "da grezzo a finito" (riferimento: post22 palco, post23 mixer). Guida completa: `tools/reel3d/GUIDA.md`.
+- Tema: palco, audio, luci, video, backstage, teatro, festival, club, mestieri dello spettacolo. L'IA e' il modo in cui il video e' fatto e il consiglio che da'.
+- Orari invariati: martedi', mercoledi', giovedi', sabato alle 10:00 (Europe/Rome). Massimo 20 post al mese (piano gratuito Metricool).
+- Metricool: Instagram, type REEL (mai TRIAL_REEL), autoPublish true, isAiGenerated true, videoCoverMilliseconds 1000.
+- Voce: Supertonic 3, voce 8 (accento italiano). Ogni frase va riascoltata da voce.py. Mai tornare alla vecchia voce.
+- Didascalia: gancio, il consiglio in 2 righe, le 6 richieste, una domanda a chi lavora nello spettacolo, 5-8 hashtag misti (spettacolo + IA). Non promettere materiali in privato se non esistono.
+- Mai marchi, loghi o modelli reali, mai persone reali, mai copiare altre pagine.
+
+### Idee 3D (segna [x] quando programmata)
+- [x] palco da concerto (post22)
+- [x] banco mixer in regia (post23)
+- [ ] line array: dalla scatola alla cassa appesa, con la copertura sul pubblico
+- [ ] testa mobile: cosa c'e' dentro, dal guscio al fascio
+- [ ] batteria microfonata
+- [ ] teatro all'italiana: dal cubo al sipario che si apre
+- [ ] flight case e carico del camion
+- [ ] console da DJ in un club
+- [ ] microfono e radiomicrofono, con il segnale che viaggia
+- [ ] festival al tramonto visto dall'alto
+- [ ] ledwall: dai singoli pixel all'immagine
+- [ ] sala di registrazione
+- [ ] rack di finali e cablaggio
+- [ ] regia luci
+- [ ] orchestra in buca
+- [ ] backstage: camerino, monitor di palco, personale
+- [ ] in-ear monitor, dall'orecchio al mixer
+- [ ] americana e motori: il montaggio in accelerata (solo effetto visivo, niente istruzioni di sicurezza)
+
+---
+(Da qui in giu' e' lo storico del vecchio formato.)
+
+
 Pagina Instagram italiana "senza volto" sull'IA usata davvero: prompt pronti e strumenti testati. Tono diretto, pratico, un filo ironico, mai da "guru". Vietato: promesse di guadagno facile, contenuti presi da altre pagine, prompt mai provati.
 
 ## Formato standard (carosello)
@@ -35,10 +69,10 @@ Un post su due della serie: "Cosa farei con l'IA se fossi un/una [mestiere]" con
 - [x] 21 L'IA ha fatto i conti di casa: ecco come (post14)
 - [x] 22 Quello che l'IA NON deve sapere di te (post16)
 - [x] 26 10 domande da fare all'IA prima di un acquisto (post15, reel)
-- [x] 27 Scrivi post per la tua attività per un mese (post20)
+- [ ] 27 (non pubblicato) Scrivi post per la tua attività per un mese (post20)
 - [ ] 28 Gli strumenti IA del mese: cosa vale la pena provare
 - [x] 30 Il prompt più utile che conosco (post19, reel: 4 prompt più utili)
-- [x] 31 (nuova) Propositi 2027 che durano: 4 prompt (post21, reel)
+- [ ] 31 (non pubblicato) Propositi 2027 che durano: 4 prompt (post21, reel)
 (I reel 4, 8, 9, 14, 17, 19, 23, 24, 25, 29 richiedono registrazioni di Diego: preparare solo i copioni.)
 
 ## Registro pubblicazioni
@@ -64,8 +98,8 @@ Un post su due della serie: "Cosa farei con l'IA se fossi un/una [mestiere]" con
 | 2026-12-26 10:00 | post17 reel | 18 |
 | 2026-12-29 10:00 | post18 carosello | 11 |
 | 2026-12-30 10:00 | post19 reel | 30 |
-| 2026-12-31 10:00 | post20 carosello | 27 |
-| 2027-01-02 10:00 | post21 reel | 31 (propositi 2027) |
+| 2026-12-31 10:00 | post22 reel 3D (al posto del carosello post20, mai pubblicato) | palco |
+| 2027-01-02 10:00 | post23 reel 3D (al posto del reel post21, mai pubblicato) | mixer |
 
 Nota 07/12/2026: nessun post pubblicato tra il 26/10 e il 6/12. Dicembre: 4/20 post usati. Statistiche finora: reel colloquio 21 copertura, reel elettricista 8, caroselli 0; salvataggi e condivisioni ancora a zero.
 

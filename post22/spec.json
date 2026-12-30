@@ -1,0 +1,13 @@
+{"scena":"palco","voce":8,"velocita":1.1,"musica":{"bpm":120,"seed":4,"accordi":"am"},
+"hook":{"title":["Tutto questo","l'ha fatto Claude"],"say":"Questo palco l'ha fatto l'intelligenza artificiale."},
+"raw":{"title":["La prima versione","4 scatoloni"],"say":"All'inizio era così: quattro scatoloni."},
+"tip":{"title":["Non scrivere","«fallo più bello»","6 richieste precise"],"say":"Non scrivere «fallo più bello». Fai sei richieste precise.","pron":"Non scrivere: fallo più bello. Fai sei richieste precise."},
+"steps":[
+{"title":"Buio","prompt":["spegni il giorno, notte","e fumo leggero nell'aria"],"say":"Uno, il buio. Spegni il giorno e metti il fumo."},
+{"title":"Struttura","prompt":["tralicci in alluminio, casse","appese, batteria, ledwall"],"say":"Due, la struttura. Tralicci, casse appese, strumenti."},
+{"title":"Fasci","prompt":["teste mobili sui tralicci,","fasci visibili nel fumo"],"say":"Tre, i fasci. La luce si deve vedere nell'aria."},
+{"title":"Pavimento","prompt":["asfalto bagnato, pozzanghere","che riflettono il palco"],"say":"Quattro, il pavimento. Bagnato, che riflette tutto."},
+{"title":"Pubblico","prompt":["mille persone di spalle,","braccia alzate, saltano"],"say":"Cinque, il pubblico. Mille persone, mani in alto."},
+{"title":"Ritmo","prompt":["movimento e colore delle","luci a tempo, 120 BPM"],"say":"Sei, il ritmo. Ogni luce va a tempo."}],
+"payoff":["Stesso palco.","6 passaggi dopo."],
+"card":{"title":["Chiedile così,","una alla volta"],"say":"Salvalo. E la prossima volta, chiedi una cosa alla volta.","list":["Notte, con fumo leggero nell'aria","Tralicci, casse appese, ledwall","Fasci di luce visibili nel fumo","Asfalto bagnato che riflette","Mille persone con le braccia alzate","Luci a tempo di musica, 120 BPM"]}}

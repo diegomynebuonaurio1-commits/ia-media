@@ -1,0 +1,13 @@
+{"scena":"mixer","voce":8,"velocita":1.1,"musica":{"bpm":124,"seed":11,"accordi":"fm","arp":"b","basso":"b"},
+"hook":{"title":["Questo mixer","non esiste"],"say":"Questo mixer non esiste. L'ha disegnato l'intelligenza artificiale."},
+"raw":{"title":["È partito da qui","3 blocchi grigi"],"say":"È partito da qui: tre blocchi grigi."},
+"tip":{"title":["Non chiedere","«un mixer realistico»","Chiedi i dettagli"],"say":"Non chiedere «un mixer realistico». Chiedi i dettagli, uno alla volta.","pron":"Non chiedere un mixer realistico. Chiedi i dettagli, uno alla volta."},
+"steps":[
+{"title":"Forma","prompt":["piano inclinato, tre schermi","rialzati, poggiapolsi"],"say":"Uno, la forma. Piano inclinato e schermi rialzati."},
+{"title":"Comandi","prompt":["24 fader da 100 mm, manopole","e tasti sopra ogni canale"],"say":"Due, i comandi. Ventiquattro fader, manopole e tasti."},
+{"title":"Schermi","prompt":["nomi dei canali, livelli e","curva di equalizzazione"],"say":"Tre, gli schermi. Nomi, livelli, equalizzatore."},
+{"title":"Materiali","prompt":["metallo spazzolato, plastica","opaca, fianchi in legno"],"say":"Quattro, i materiali. Metallo, plastica, legno."},
+{"title":"Contesto","prompt":["in regia, di notte, palco","acceso e pubblico davanti"],"say":"Cinque, il contesto. In regia, durante il concerto."},
+{"title":"Suono","prompt":["livelli e fader si muovono","con la musica, 124 BPM"],"say":"Sei, il suono. I livelli seguono la musica."}],
+"payoff":["Stesso mixer.","6 passaggi dopo."],
+"card":{"title":["Funziona con","qualsiasi oggetto"],"say":"Salvalo. E dimmi nei commenti cosa costruiamo la prossima volta.","list":["Forma: inclinazione, parti, misure","Comandi: quanti, quali, dove","Schermi: cosa c'è scritto","Materiali: metallo, plastica, legno","Contesto: dove si trova, che ora è","Suono: cosa si muove e a che tempo"]}}
